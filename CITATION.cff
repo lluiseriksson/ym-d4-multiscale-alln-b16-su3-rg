@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software or formalization, please cite it as below."
+title: "ym-d4-multiscale-alln-b16-su3-rg: First L->inf Multi-Step Balaban Closure & Sub-10^6 Existence, Zero-Seed B_16 Ceiling-Break + All-N Mass-Gap Theorem, and 1-Loop D_4 Symanzik Lambda Ratios + First Live 4D D_4 SU(3) Bridge"
+authors:
+  - family-names: "Eriksson"
+    given-names: "Lluís"
+    email: "editor@airr.science"
+date-released: "2026-12-02"
+license: "MIT"
+repository-code: "https://github.com/lluiseriksson/ym-d4-multiscale-alln-b16-su3-rg"
